@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 14
+names: ['F1 grenade', 'MON-50 directional mine', 'OZM-72 bounding mine', 'PFM-1 butterfly mine', 'PMN-2 anti-personnel mine', 'RGN grenade', 'RPG-7 rocket', 'TM-62 anti-tank mine', 'artillery shell', 'claymore anti-personnel mine', 'drone', 'gun', 'person', 'shovel']
+
+roboflow:
+  workspace: workspace-sggzq
+  project: project-v2-x7phw
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/workspace-sggzq/project-v2-x7phw/dataset/1
